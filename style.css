@@ -1,0 +1,87 @@
+#homepage{
+  background-image: url("img/Russia-Mountain.png");
+  background-size: cover;
+}
+
+
+
+
+
+
+
+
+nav{
+  padding:8px;
+  background-color: rgb(98, 0, 255);
+  display: flex;
+  border-radius: 10px;
+}
+nav a{
+  color:cyan;
+  display:inline-block;
+  text-align:center;
+  font-family: Arial;
+  font-size: larger;
+  text-decoration:none;
+  flex: 1;
+}
+nav a:hover{
+    background-color:rgb(255, 136, 0);
+    color:white;
+    transition:0.5s;
+}
+
+.container{
+  display: flex;
+}
+
+#main_index div{
+  flex: 5;
+}
+
+#main_index #img{
+  flex:none;
+  flex: 4;
+}
+
+#main1{
+  padding:2px;
+}
+
+#main1 div{
+  flex:1;
+}
+
+#main1 img{
+  height: 300;
+}
+
+#img img{
+  padding: 10px;
+  margin: 10px;
+}
+
+.column{
+  flex-direction: column;
+}
+
+.center{
+  align-items:center;
+  justify-content: center;
+}
+
+h1{
+  font-size: 35px;
+  text-align: center;
+}
+
+#para{
+  height: 400px;
+  background-color: aliceblue;
+  border-radius: 20px;
+}
+
+p{
+  font-family: Arial;
+  font-size: 30px;
+}
