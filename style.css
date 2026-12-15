@@ -8,10 +8,15 @@
   background-size: cover;
 }
 
+#landmarks{
+  background-image: url("img/landmarks_background.webp");
+  background-size: cover;
+}
 
-
-
-
+#cuisine{
+  background-image: url("img/cuisine_background.jpg");
+  background-size: cover;
+}
 
 nav{
   padding:8px;
